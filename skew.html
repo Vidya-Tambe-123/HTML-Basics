@@ -1,0 +1,35 @@
+<!-- skew(20deg) -> skew an element by 20 degrees across x-axis.
+
+skew(30deg, 10deg) -> skews an element by 30 degrees across x-axis and 10 degrees across y-axis.
+
+skewX(15deg) -> skews an element by 15 degrees across x-axis.
+
+skewY(45deg) -> skews an element by 45 degrees across y-axis. -->
+<html>
+<head>
+    <title>Rotation Demo</title>
+	<link rel="stylesheet" type="text/css" href="skew.css">
+    <style>
+        img
+{
+width:200px;
+height:200px;
+border:1px solid #440000;
+}
+img#skew
+{
+width:200px;
+height:200px;
+border:1px solid #440000;
+margin-top:70px;
+transform:skew(30deg,20deg);
+}
+
+    </style>
+</head>
+<body>
+<br />
+<img src="images/Toy.jpg" alt="Toy"></img>
+<img id="skew" src="images/Toy.jpg" alt="ToySkew"></img>
+</body>
+</html>
